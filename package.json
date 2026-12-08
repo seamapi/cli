@@ -131,5 +131,9 @@
     "tsx": "^4.6.2",
     "typescript": "^6.0.3",
     "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "@modelcontextprotocol/client": "~2.3.1",
+    "minimatch": "~11.0.10"
   }
 }
